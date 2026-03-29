@@ -1,9 +1,17 @@
-# mac-lookup
+# mac_lookup
 
-MAC address vendor lookup (offline OUI). Zero-dependency, single-file Python CLI.
+MAC address parser and OUI prefix lookup
+
+Single-file, zero-dependency Python CLI tool.
 
 ## Usage
 
 ```bash
-python3 mac_lookup.py --help
+python mac_lookup.py --help
+```
+
+## Test
+
+```bash
+python -c "import mac_lookup; mac_lookup.test()"
 ```
